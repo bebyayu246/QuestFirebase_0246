@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "924821222100",
+    "project_id": "myfirebasepam",
+    "storage_bucket": "myfirebasepam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:924821222100:android:e54fd34e1518dbfb064141",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB6tWgyRJauCi3xgWXhD7VEMRjR298Q_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
