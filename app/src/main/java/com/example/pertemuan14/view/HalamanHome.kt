@@ -98,8 +98,11 @@ fun HomeBody(
     ) {
         when(statusUiSiswa){
             is StatusUiSiswa.Loading -> LoadingScreen()
-            is StatusUiSiswa.Success -> DaftarSiswa(itemSiswa = statusUiSiswa.siswa ,
-                onSiswaClick = {onSiswaClick(it.id.toInt())} )
+            is StatusUiSiswa.Success -> DaftarSiswa(
+                itemSiswa = statusUiSiswa.siswa,
+                onSiswaClick = { onSiswaClick(it.id.toInt()) },
+                modifier = modifier.fillMaxSize()
+            )
             is StatusUiSiswa.Error -> ErrorScreen(
                 retryAction,
                 modifier.fillMaxSize()
@@ -137,7 +140,7 @@ fun DaftarSiswa(
     onSiswaClick: (Siswa) -> Unit,
     modifier: Modifier = Modifier
 ){
-    LazyColumn(modifier = Modifier){
+    LazyColumn(modifier = modifier){
         items(items = itemSiswa, key = {it.id}){
                 person ->
             ItemSiswa(
